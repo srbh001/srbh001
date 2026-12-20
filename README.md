@@ -1,25 +1,45 @@
-# 👋 Hi, I’m Saurabh!
-•	🎓 Electrical Engineering @ IIT Bombay | Exploring AI, IoT, and Cloud Technologies<br>	
-•	💻 Software Developer | Interested in systems, data, and intelligent solutions<br>	
-•	⚡ Worked on Smart Energy Monitoring & AI-Powered Learning Platforms<br>	
-•	🚀 Learning to connect hardware & software for practical applications
+<p align="center">
+  <img src="assets/header.png" alt="saurabh kumar: systems, maps, speech, AI &amp; ML. topographic contours flowing into an audio waveform." width="100%" />
+</p>
 
+<p align="center">
+  <b>electrical engineering · iit bombay · 2027</b><br />
+  dual degree · cs minor · communications &amp; signal processing
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/srbh001">linkedin</a> &nbsp; / &nbsp;
+  <a href="mailto:sksaurabhkumar009@gmail.com">email</a>
+</p>
 
+### hey, i'm saurabh.
 
-# 💻 Tech Stack:
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=flat&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=flat&logo=dart&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=flat&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=srbh001&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=srbh001&theme=tokyonight&hide_border=true)<br/>
+i like figuring out how things work under the hood, from HTTP servers and Redis to spatial databases and speech models. i write Rust and Python, build backend systems, and enjoy the overlap between software and signal processing.
 
+currently exploring audio-visual speech recognition for hindi: helping speech models use lip movements to understand noisy audio, as part of my thesis at iit bombay's dap lab.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=srbh001&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+### languages
+
+![Rust](https://img.shields.io/badge/Rust-151D1E?style=for-the-badge&logo=rust&logoColor=E8DCC4)
+![Python](https://img.shields.io/badge/Python-151D1E?style=for-the-badge&logo=python&logoColor=E6BB70)
+![C](https://img.shields.io/badge/C-151D1E?style=for-the-badge&logo=c&logoColor=ACBF9B)
+![SQL](https://img.shields.io/badge/SQL-151D1E?style=for-the-badge&logo=postgresql&logoColor=ACBF9B)
+![Dart](https://img.shields.io/badge/Dart-151D1E?style=for-the-badge&logo=dart&logoColor=E8DCC4)
+
+### toolkit
+
+| area | tools & skills |
+| :--- | :--- |
+| **backend** | Django · Django REST Framework · FastAPI · Flask · Nginx |
+| **data & maps** | PostgreSQL · PostGIS · Redis · BigQuery · GDAL / ogr2ogr |
+| **speech & ML** | Whisper · AV-HuBERT · SyncNet · multimodal fusion |
+| **systems** | TCP / HTTP · parsers · assemblers · netlist simulation · ATPG |
+| **apps** | Flutter |
+
+### things i've built
+
+a few things i've built: [AGIS](https://terrastack.ai/agis) for geospatial market reports with AI agents, a [Rust HTTP server](https://github.com/srbh001/cf-http-server), a [Redis clone](https://github.com/srbh001/cf-redis-rust), [seil](https://github.com/srbh001/seil) for iitb CPU assembly, and [VLSI tools](https://github.com/srbh001/VLSI_CAD).
 
 ---
-[![](https://visitcount.itsvg.in/api?id=srbh001&icon=0&color=0)](https://visitcount.itsvg.in)
 
-
-
-
+<sub>backend / systems / ML infrastructure / speech. always happy to talk.</sub>
